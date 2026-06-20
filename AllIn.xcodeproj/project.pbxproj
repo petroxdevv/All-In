@@ -1,0 +1,298 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BB20000100000000000000BB /* AllInApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB10000100000000000000BB /* AllInApp.swift */; };
+		BB20000200000000000000BB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB10000200000000000000BB /* ContentView.swift */; };
+		BB20000300000000000000BB /* BatteryMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB10000300000000000000BB /* BatteryMonitor.swift */; };
+		BB20000400000000000000BB /* BatteryHistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB10000400000000000000BB /* BatteryHistoryStore.swift */; };
+		BB20000500000000000000BB /* BatteryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB10000500000000000000BB /* BatteryViewModel.swift */; };
+		BB20000600000000000000BB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB10000600000000000000BB /* Assets.xcassets */; };
+		BB20000A00000000000000BB /* BatteryIconView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB10000A00000000000000BB /* BatteryIconView.swift */; };
+		BB20000B00000000000000BB /* ExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB10000B00000000000000BB /* ExportService.swift */; };
+		BB20000C00000000000000BB /* ExportReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB10000C00000000000000BB /* ExportReportView.swift */; };
+		BB20000800000000000000BB /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BB10000800000000000000BB /* IOKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BB10000100000000000000BB /* AllInApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllInApp.swift; sourceTree = "<group>"; };
+		BB10000200000000000000BB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BB10000300000000000000BB /* BatteryMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryMonitor.swift; sourceTree = "<group>"; };
+		BB10000400000000000000BB /* BatteryHistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryHistoryStore.swift; sourceTree = "<group>"; };
+		BB10000500000000000000BB /* BatteryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryViewModel.swift; sourceTree = "<group>"; };
+		BB10000600000000000000BB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB10000700000000000000BB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB10000900000000000000BB /* AllIn.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AllIn.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB10000A00000000000000BB /* BatteryIconView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryIconView.swift; sourceTree = "<group>"; };
+		BB10000B00000000000000BB /* ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportService.swift; sourceTree = "<group>"; };
+		BB10000C00000000000000BB /* ExportReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportReportView.swift; sourceTree = "<group>"; };
+		BB10000800000000000000BB /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BB30000200000000000000BB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB20000800000000000000BB /* IOKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BB40000400000000000000BB /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				BB10000800000000000000BB /* IOKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		BB40000100000000000000BB = {
+			isa = PBXGroup;
+			children = (
+				BB40000300000000000000BB /* AllIn */,
+				BB40000200000000000000BB /* Products */,
+				BB40000400000000000000BB /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		BB40000200000000000000BB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB10000900000000000000BB /* AllIn.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BB40000300000000000000BB /* AllIn */ = {
+			isa = PBXGroup;
+			children = (
+				BB10000100000000000000BB /* AllInApp.swift */,
+				BB10000200000000000000BB /* ContentView.swift */,
+				BB10000300000000000000BB /* BatteryMonitor.swift */,
+				BB10000400000000000000BB /* BatteryHistoryStore.swift */,
+				BB10000500000000000000BB /* BatteryViewModel.swift */,
+				BB10000A00000000000000BB /* BatteryIconView.swift */,
+				BB10000B00000000000000BB /* ExportService.swift */,
+				BB10000C00000000000000BB /* ExportReportView.swift */,
+				BB10000600000000000000BB /* Assets.xcassets */,
+				BB10000700000000000000BB /* Info.plist */,
+			);
+			path = AllIn;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BB50000100000000000000BB /* AllIn */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB80000200000000000000BB /* Build configuration list for PBXNativeTarget "AllIn" */;
+			buildPhases = (
+				BB30000100000000000000BB /* Sources */,
+				BB30000200000000000000BB /* Frameworks */,
+				BB30000300000000000000BB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AllIn;
+			productName = AllIn;
+			productReference = BB10000900000000000000BB /* AllIn.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BB60000100000000000000BB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					BB50000100000000000000BB = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = BB80000100000000000000BB /* Build configuration list for PBXProject "AllIn" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BB40000100000000000000BB;
+			productRefGroup = BB40000200000000000000BB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BB50000100000000000000BB /* AllIn */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BB30000300000000000000BB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB20000600000000000000BB /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BB30000100000000000000BB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB20000100000000000000BB /* AllInApp.swift in Sources */,
+				BB20000200000000000000BB /* ContentView.swift in Sources */,
+				BB20000300000000000000BB /* BatteryMonitor.swift in Sources */,
+				BB20000400000000000000BB /* BatteryHistoryStore.swift in Sources */,
+				BB20000500000000000000BB /* BatteryViewModel.swift in Sources */,
+				BB20000A00000000000000BB /* BatteryIconView.swift in Sources */,
+				BB20000B00000000000000BB /* ExportService.swift in Sources */,
+				BB20000C00000000000000BB /* ExportReportView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BB70000100000000000000BB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BB70000200000000000000BB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BB70000300000000000000BB /* Debug (target) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AllIn/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.petroxdev.allin";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BB70000400000000000000BB /* Release (target) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AllIn/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.petroxdev.allin";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BB80000100000000000000BB /* Build configuration list for PBXProject "AllIn" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB70000100000000000000BB /* Debug */,
+				BB70000200000000000000BB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BB80000200000000000000BB /* Build configuration list for PBXNativeTarget "AllIn" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB70000300000000000000BB /* Debug */,
+				BB70000400000000000000BB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = BB60000100000000000000BB /* Project object */;
+}
